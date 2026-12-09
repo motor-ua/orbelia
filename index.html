@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbelia</title>
+<meta name="description" content="Orbelia — astrology for Windows.">
+<style>
+:root { --bg: #f7f7fb; --card: #ffffff; --text: #1b1b1f; --muted: #5d6170; --line: #e1e2ea; --accent: #2b2e7a; --star: #e0a93b; }
+@media (prefers-color-scheme: dark) { :root { --bg: #10121f; --card: #181b2c; --text: #ececf3; --muted: #a3a6b8; --line: #2b2f45; --accent: #aeb3ff; --star: #f0c060; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+header a { color: inherit; text-decoration: none; font-weight: 600; font-size: 20px; }
+.star { width: 28px; height: 28px; }
+nav.langs { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 24px; }
+nav.langs a { padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--accent); text-decoration: none; font-size: 14px; }
+nav.langs a:hover { background: var(--card); }
+article { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+h1 { font-size: 26px; line-height: 1.25; margin: 0 0 4px; }
+h2 { font-size: 18px; margin: 28px 0 8px; }
+.date { color: var(--muted); margin: 0 0 16px; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+code { font-family: Consolas, "Cascadia Mono", monospace; font-size: 14px; background: var(--bg); padding: 1px 4px; border-radius: 4px; overflow-wrap: anywhere; }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+footer { color: var(--muted); font-size: 14px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+<header><svg class="star" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="var(--accent)" stroke-width="2.4"/><path d="M16 5 L18.4 13.6 L27 16 L18.4 18.4 L16 27 L13.6 18.4 L5 16 L13.6 13.6 Z" fill="var(--star)"/></svg><a href="/orbelia/">Orbelia</a></header>
+<article>
+<h1>Orbelia</h1>
+<p>Astrology for Windows: natal charts, forecasts, readings and dozens of techniques, calculated on your
+computer with NASA JPL ephemerides. No account, no tracking, no advertising.</p>
+<p>Астрология для Windows: натальные карты, прогнозы, трактовки и десятки техник, рассчитанные на вашем
+компьютере по эфемеридам NASA JPL. Без учётной записи, слежки и рекламы.</p>
+<p>Astrología para Windows: cartas natales, predicciones, interpretaciones y decenas de técnicas, calculadas
+en su ordenador con las efemérides de NASA JPL. Sin cuenta, sin seguimiento y sin publicidad.</p>
+<ul>
+<li><a href="privacy/">Privacy policy · Политика конфиденциальности · Política de privacidad</a></li>
+<li><a href="https://github.com/motor-ua/orbelia/issues">Questions and feedback · Вопросы · Preguntas</a></li>
+</ul>
+</article>
+<footer>Orbelia · astrology for Windows</footer>
+</main>
+</body>
+</html>
