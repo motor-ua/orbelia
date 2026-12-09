@@ -1,0 +1,20 @@
+name: Privacy question · Вопрос о конфиденциальности · Pregunta sobre privacidad
+description: Ask how Orbelia handles your data. · Спросите, как Orbelia обращается с вашими данными. · Pregunte cómo trata Orbelia sus datos.
+title: "Privacy: "
+labels: ["privacy"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The privacy policy: https://motor-ua.github.io/orbelia/privacy/
+
+        **Do not post personal data here** (names, birth data, charts): issues are public.
+        **Не публикуйте здесь личные данные** (имена, данные рождения, карты): обращения видны всем.
+        **No publique aquí datos personales** (nombres, datos de nacimiento, cartas): las incidencias son públicas.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question · Ваш вопрос · Su pregunta
+      description: In English, Russian or Spanish. · На английском, русском или испанском. · En inglés, ruso o español.
+    validations:
+      required: true
