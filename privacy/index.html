@@ -31,7 +31,7 @@ footer { color: var(--muted); font-size: 14px; text-align: center; }
 <body>
 <main>
 <header><svg class="star" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="var(--accent)" stroke-width="2.4"/><path d="M16 5 L18.4 13.6 L27 16 L18.4 18.4 L16 27 L13.6 18.4 L5 16 L13.6 13.6 Z" fill="var(--star)"/></svg><a href="/orbelia/">Orbelia</a></header>
-<nav class="langs" aria-label="Language"><a href="#en" hreflang="en">English</a><a href="#ru" hreflang="ru">Русский</a><a href="#es" hreflang="es">Español</a></nav>
+<nav class="langs" aria-label="Language"><a href="#en" hreflang="en">English</a><a href="#ru" hreflang="ru">Русский</a><a href="#es" hreflang="es">Español</a><a href="#uk" hreflang="uk">Українська</a><a href="#de" hreflang="de">Deutsch</a></nav>
 <article id="en" lang="en">
 <h1>Orbelia — Privacy Policy</h1>
 <p class="date"><em>Effective: 11 December 2026</em></p>
@@ -85,6 +85,42 @@ footer { color: var(--muted); font-size: 14px; text-align: center; }
 <p>Orbelia no está dirigida a menores y no recopila datos de nadie.</p>
 <h2>Cambios</h2>
 <p>Si esta política cambia, la nueva versión se publicará en la misma dirección con una nueva fecha.</p>
+</article>
+<article id="uk" lang="uk">
+<h1>Orbelia — Політика конфіденційності</h1>
+<p class="date"><em>Діє з 11 грудня 2026 року</em></p>
+<p>Orbelia — астрологічна програма для Windows. Вона працює на вашому комп'ютері й не збирає, не продає і не передає персональні дані.</p>
+<h2>Що залишається на вашому комп'ютері</h2>
+<ul><li><strong>Карти й події життя</strong>, які ви вводите (імена, дати, час і місце народження, нотатки, мітки й записи консультацій), зберігаються в локальній базі (<code>charts.db</code>) у папці даних програми й нікуди не надсилаються.</li><li><strong>Параметри</strong> (<code>settings.txt</code>), <strong>ваші варіанти тлумачень</strong> і <strong>журнал помилок</strong> (<code>error.log</code>) зберігаються в тій самій папці. Журнал містить лише технічні повідомлення й нікуди не надсилається; ви можете самі додати його до повідомлення про проблему.</li><li><strong>Таблиці котирувань</strong>, які ви відкриваєте на вкладці «Ринки» (Небо зараз → Ринки), читаються з вашого диска; програма запам'ятовує лише розташування файлу на комп'ютері.</li><li><strong>Друк, PDF і файли Word</strong> готуються на комп'ютері; попередній перегляд використовує Microsoft Edge WebView2 лише з локальним вмістом.</li><li>База міст, ефемериди, карти відомих людей і тексти тлумачень входять до програми й читаються з диска.</li></ul>
+<p>Папка даних — <code>%LOCALAPPDATA%\Orbelia</code>, її вказано в розділі «Про програму». Видалення програми або цієї папки видаляє всі ці дані.</p>
+<h2>Що надсилається через інтернет</h2>
+<p>Лише коли ви самі додаєте астероїд або комету (Параметри → Свої астероїди й комети), введений номер, назва чи позначення (наприклад, «433», «Eros» або «1P») надсилається до NASA JPL — до бази малих тіл (<code>ssd-api.jpl.nasa.gov</code>), щоб знайти тіло, і до JPL Horizons (<code>ssd.jpl.nasa.gov</code>), щоб завантажити його орбіту. Більше нічого не надсилається: ні дані карт, ні імена, ні будь-які ідентифікатори вас чи вашого пристрою. Для цих сервісів діє політика конфіденційності NASA: <a href="https://www.nasa.gov/privacy/">https://www.nasa.gov/privacy/</a></p>
+<p>Посилання в розділі «Про програму» (GeoNames, Creative Commons, NASA JPL) відкриваються в браузері лише після вашого натискання.</p>
+<p>Більше Orbelia нічого не надсилає. Компоненти Windows, на які спирається програма, наприклад Microsoft Edge WebView2 (попередній перегляд друку) і сповіщення Windows (нагадування про транзити, що плануються на вашому комп'ютері), обслуговує Microsoft; вони можуть самостійно звертатися до служб Microsoft, наприклад по оновлення. Для них діє заява про конфіденційність Microsoft: <a href="https://privacy.microsoft.com/">https://privacy.microsoft.com/</a></p>
+<h2>Чого програма не робить</h2>
+<ul><li>Немає облікових записів і входу.</li><li>Немає аналітики, телеметрії, стеження й реклами.</li><li>Немає доступу до місцезнаходження, контактів, камери й мікрофона.</li></ul>
+<h2>Діти</h2>
+<p>Orbelia не призначена для дітей і ні в кого не збирає даних.</p>
+<h2>Зміни</h2>
+<p>Якщо політика зміниться, нову версію буде опубліковано за тією самою адресою з новою датою.</p>
+</article>
+<article id="de" lang="de">
+<h1>Orbelia — Datenschutzerklärung</h1>
+<p class="date"><em>Gültig ab 11. Dezember 2026</em></p>
+<p>Orbelia ist eine Astrologie-Anwendung für Windows. Sie arbeitet auf Ihrem Computer und erhebt, verkauft oder teilt keine personenbezogenen Daten.</p>
+<h2>Was auf Ihrem Computer bleibt</h2>
+<ul><li><strong>Horoskope und Lebensereignisse</strong>, die Sie eingeben (Namen, Geburtsdaten, -zeiten und -orte, Notizen, Schlagwörter und Beratungsnotizen), werden in einer lokalen Datenbank (<code>charts.db</code>) im Datenordner der Anwendung gespeichert. Sie werden nirgendwohin gesendet.</li><li><strong>Einstellungen</strong> (<code>settings.txt</code>), <strong>Ihre eigenen Fassungen der Deutungen</strong> und das <strong>Fehlerprotokoll</strong> (<code>error.log</code>) liegen im selben Ordner. Das Fehlerprotokoll enthält nur technische Meldungen und wird nicht gesendet; Sie können es selbst weitergeben, wenn Sie ein Problem melden.</li><li><strong>Kurstabellen</strong>, die Sie auf der Registerkarte „Märkte“ (Himmel jetzt → Märkte) öffnen, werden von Ihrer Festplatte gelesen; die Anwendung merkt sich nur den Speicherort der Datei auf Ihrem Computer.</li><li><strong>Ausdrucke, PDFs und Word-Dateien</strong> werden lokal erstellt; die Druckvorschau verwendet Microsoft Edge WebView2 ausschließlich mit lokalen Inhalten.</li><li>Die Städtedatenbank, die Ephemeriden, die Horoskope bekannter Persönlichkeiten und die Deutungstexte sind Teil der Anwendung und werden lokal gelesen.</li></ul>
+<p>Der Datenordner ist <code>%LOCALAPPDATA%\Orbelia</code> und wird auf der Seite „Über“ angezeigt. Wenn Sie die Anwendung deinstallieren oder diesen Ordner löschen, werden alle diese Daten entfernt.</p>
+<h2>Was über das Internet gesendet wird</h2>
+<p>Nur wenn Sie selbst einen Asteroiden oder Kometen hinzufügen (Einstellungen → Eigene Asteroiden und Kometen), werden die eingegebene Nummer, der Name oder die Bezeichnung (zum Beispiel „433“, „Eros“ oder „1P“) an die NASA JPL gesendet – an die Small-Body Database API (<code>ssd-api.jpl.nasa.gov</code>), um den Körper zu finden, und an JPL Horizons (<code>ssd.jpl.nasa.gov</code>), um seine Bahn herunterzuladen. Sonst wird nichts gesendet: keine Horoskopdaten, keine Namen, keine Kennungen von Ihnen oder Ihrem Gerät. Für diese Dienste gilt die Datenschutzerklärung der NASA: <a href="https://www.nasa.gov/privacy/">https://www.nasa.gov/privacy/</a></p>
+<p>Links auf der Seite „Über“ (GeoNames, Creative Commons, NASA JPL) öffnen sich in Ihrem Browser nur, wenn Sie darauf klicken.</p>
+<p>Orbelia selbst sendet nichts weiter. Windows-Komponenten, auf die sich die Anwendung stützt, etwa Microsoft Edge WebView2 (für die Druckvorschau) und Windows-Benachrichtigungen (für Transit- Erinnerungen, die auf Ihrem Computer geplant werden), werden von Microsoft betreut und können sich selbstständig mit Microsoft-Diensten verbinden, zum Beispiel um Updates zu installieren; für sie gilt die Datenschutzerklärung von Microsoft: <a href="https://privacy.microsoft.com/">https://privacy.microsoft.com/</a></p>
+<h2>Was die Anwendung nicht tut</h2>
+<ul><li>Keine Konten und keine Anmeldung.</li><li>Keine Analyse, Telemetrie, Nachverfolgung oder Werbung.</li><li>Kein Zugriff auf Standort, Kontakte, Kamera oder Mikrofon.</li></ul>
+<h2>Kinder</h2>
+<p>Orbelia richtet sich nicht an Kinder und erhebt von niemandem Daten.</p>
+<h2>Änderungen</h2>
+<p>Wenn sich diese Erklärung ändert, wird die neue Fassung unter derselben Adresse mit neuem Datum veröffentlicht.</p>
 </article>
 <footer>Orbelia · astrology for Windows</footer>
 </main>
